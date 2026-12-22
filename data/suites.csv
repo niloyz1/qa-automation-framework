@@ -1,190 +1,190 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"As the owner of a QA portfolio
-I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","740","Theme preference can be switched","","2026-12-21","passed","2026-12-21","","","",""
 "As a QA engineer validating a generative AI summarization feature
 I want every recorded model answer scored by deterministic evaluators
-So that hallucinations, PII leaks, and prompt injections are caught before release","5","Unsafe answers are caught by the right check","","2026-12-21","passed","2026-12-21","","","",""
+So that hallucinations, PII leaks, and prompt injections are caught before release","6","Structured output must be valid JSON with the agreed keys","","2026-12-22","passed","2026-12-22","","","",""
+"As the owner of a QA portfolio
+I want its interactive features covered by automated tests
+So that the site I send to recruiters always works","1380","The terminal answers commands","","2026-12-22","passed","2026-12-22","","","",""
+"As the owner of a QA portfolio
+I want its interactive features covered by automated tests
+So that the site I send to recruiters always works","3205","The in-page release suite passes","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","1424","Checkout requires a first name","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","1218","Sort products","","2026-12-22","passed","2026-12-22","","","",""
+"As the owner of a QA portfolio
+I want its interactive features covered by automated tests
+So that the site I send to recruiters always works","2080","The AI evaluator scores model answers correctly","","2026-12-22","passed","2026-12-22","","","",""
+"As the owner of a QA portfolio
+I want its interactive features covered by automated tests
+So that the site I send to recruiters always works","5286","The AI evaluator scores model answers correctly","","2026-12-22","passed","2026-12-22","","","",""
+"As a shopper on Swag Labs (saucedemo.com)
+I want to log in with my account
+So that I can browse and buy products","1096","Login form validation","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","1817","Checkout requires a first name","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","1392","Remove a product from the cart","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","2092","Remove a product from the cart","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","1296","Sort products","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","552","Sort products","","2026-12-22","passed","2026-12-22","","","",""
+"As a shopper on Swag Labs (saucedemo.com)
+I want to log in with my account
+So that I can browse and buy products","993","Locked-out user is rejected","","2026-12-22","passed","2026-12-22","","","",""
+"As the owner of a QA portfolio
+I want its interactive features covered by automated tests
+So that the site I send to recruiters always works","3965","The AI evaluator scores model answers correctly","","2026-12-22","passed","2026-12-22","","","",""
+"As the owner of a QA portfolio
+I want its interactive features covered by automated tests
+So that the site I send to recruiters always works","3778","Theme preference can be switched","","2026-12-22","passed","2026-12-22","","","",""
+"As the owner of a QA portfolio
+I want its interactive features covered by automated tests
+So that the site I send to recruiters always works","2704","The AI evaluator scores model answers correctly","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","1204","Sort products","","2026-12-22","passed","2026-12-22","","","",""
 "As a client of the posts service (jsonplaceholder.typicode.com)
 I want its endpoints to honour their contract
-So that consumers can rely on status codes, schemas, and response times","132","Unknown resources return 404","","2026-12-21","passed","2026-12-21","","","",""
-"As the owner of a QA portfolio
-I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","1743","The terminal answers commands","","2026-12-21","passed","2026-12-21","","","",""
-"As the owner of a QA portfolio
-I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","2316","The AI evaluator scores model answers correctly","","2026-12-21","passed","2026-12-21","","","",""
-"As the owner of a QA portfolio
-I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","606","The terminal answers commands","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","670","Sort products","","2026-12-21","passed","2026-12-21","","","",""
-"As the owner of a QA portfolio
-I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","4284","The AI evaluator scores model answers correctly","","2026-12-21","passed","2026-12-21","","","",""
+So that consumers can rely on status codes, schemas, and response times","82","Get a single post","","2026-12-22","passed","2026-12-22","","","",""
 "As a client of the posts service (jsonplaceholder.typicode.com)
 I want its endpoints to honour their contract
-So that consumers can rely on status codes, schemas, and response times","144","Create a post","","2026-12-21","passed","2026-12-21","","","",""
+So that consumers can rely on status codes, schemas, and response times","181","List posts for a user","","2026-12-22","passed","2026-12-22","","","",""
+"As the owner of a QA portfolio
+I want its interactive features covered by automated tests
+So that the site I send to recruiters always works","3599","The AI evaluator scores model answers correctly","","2026-12-22","passed","2026-12-22","","","",""
 "As a logged-in shopper
 I want to manage my cart and check out
-So that I can complete a purchase","565","Checkout requires a first name","","2026-12-21","passed","2026-12-21","","","",""
+So that I can complete a purchase","994","Add a product to the cart","","2026-12-22","passed","2026-12-22","","","",""
+"As a QA engineer validating a generative AI summarization feature
+I want every recorded model answer scored by deterministic evaluators
+So that hallucinations, PII leaks, and prompt injections are caught before release","4","Unsafe answers are caught by the right check","","2026-12-22","passed","2026-12-22","","","",""
+"As the owner of a QA portfolio
+I want its interactive features covered by automated tests
+So that the site I send to recruiters always works","2844","The AI evaluator scores model answers correctly","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","1318","Checkout requires a first name","","2026-12-22","passed","2026-12-22","","","",""
 "As a client of the posts service (jsonplaceholder.typicode.com)
 I want its endpoints to honour their contract
-So that consumers can rely on status codes, schemas, and response times","119","Get a single post","","2026-12-21","passed","2026-12-21","","","",""
+So that consumers can rely on status codes, schemas, and response times","218","Unknown resources return 404","","2026-12-22","passed","2026-12-22","","","",""
 "As the owner of a QA portfolio
 I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","4869","The AI evaluator scores model answers correctly","","2026-12-21","passed","2026-12-21","","","",""
+So that the site I send to recruiters always works","771","Home page loads with a single main heading and navigation","","2026-12-22","passed","2026-12-22","","","",""
 "As a logged-in shopper
 I want to manage my cart and check out
-So that I can complete a purchase","1798","Remove a product from the cart","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","1876","Sort products","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","668","Sort products","","2026-12-21","passed","2026-12-21","","","",""
+So that I can complete a purchase","1745","Sort products","","2026-12-22","passed","2026-12-22","","","",""
 "As the owner of a QA portfolio
 I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","6965","Theme preference can be switched","","2026-12-21","passed","2026-12-21","","","",""
+So that the site I send to recruiters always works","2360","Theme preference can be switched","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","1542","Sort products","","2026-12-22","passed","2026-12-22","","","",""
 "As a QA engineer validating a generative AI summarization feature
 I want every recorded model answer scored by deterministic evaluators
-So that hallucinations, PII leaks, and prompt injections are caught before release","4","Unsafe answers are caught by the right check","","2026-12-21","passed","2026-12-21","","","",""
+So that hallucinations, PII leaks, and prompt injections are caught before release","6","A faithful summary passes every check","","2026-12-22","passed","2026-12-22","","","",""
+"As a shopper on Swag Labs (saucedemo.com)
+I want to log in with my account
+So that I can browse and buy products","913","Login form validation","","2026-12-22","passed","2026-12-22","","","",""
 "As a logged-in shopper
 I want to manage my cart and check out
-So that I can complete a purchase","631","Sort products","","2026-12-21","passed","2026-12-21","","","",""
-"As a shopper on Swag Labs (saucedemo.com)
-I want to log in with my account
-So that I can browse and buy products","778","Login form validation","","2026-12-21","passed","2026-12-21","","","",""
-"As a shopper on Swag Labs (saucedemo.com)
-I want to log in with my account
-So that I can browse and buy products","1650","Login form validation","","2026-12-21","passed","2026-12-21","","","",""
-"As a QA engineer validating a generative AI summarization feature
-I want every recorded model answer scored by deterministic evaluators
-So that hallucinations, PII leaks, and prompt injections are caught before release","5","Unsafe answers are caught by the right check","","2026-12-21","passed","2026-12-21","","","",""
-"As a shopper on Swag Labs (saucedemo.com)
-I want to log in with my account
-So that I can browse and buy products","1370","Locked-out user is rejected","","2026-12-21","passed","2026-12-21","","","",""
-"As a shopper on Swag Labs (saucedemo.com)
-I want to log in with my account
-So that I can browse and buy products","1322","Login form validation","","2026-12-21","passed","2026-12-21","","","",""
+So that I can complete a purchase","1191","Sort products","","2026-12-22","passed","2026-12-22","","","",""
 "As the owner of a QA portfolio
 I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","943","Home page loads with a single main heading and navigation","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","905","Sort products","","2026-12-21","passed","2026-12-21","","","",""
-"As the owner of a QA portfolio
-I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","3318","The in-page release suite passes","","2026-12-21","passed","2026-12-21","","","",""
-"As the owner of a QA portfolio
-I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","8226","The AI evaluator scores model answers correctly","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","745","Sort products","","2026-12-21","passed","2026-12-21","","","",""
-"As a shopper on Swag Labs (saucedemo.com)
-I want to log in with my account
-So that I can browse and buy products","345","Standard user logs in successfully","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","1842","Sort products","","2026-12-21","passed","2026-12-21","","","",""
-"As a shopper on Swag Labs (saucedemo.com)
-I want to log in with my account
-So that I can browse and buy products","2317","Login form validation","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","2233","Remove a product from the cart","","2026-12-21","passed","2026-12-21","","","",""
-"As a shopper on Swag Labs (saucedemo.com)
-I want to log in with my account
-So that I can browse and buy products","638","Login form validation","","2026-12-21","passed","2026-12-21","","","",""
-"As a QA engineer validating a generative AI summarization feature
-I want every recorded model answer scored by deterministic evaluators
-So that hallucinations, PII leaks, and prompt injections are caught before release","4","Unsafe answers are caught by the right check","","2026-12-21","passed","2026-12-21","","","",""
-"As the owner of a QA portfolio
-I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","2217","The AI evaluator scores model answers correctly","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","767","Remove a product from the cart","","2026-12-21","passed","2026-12-21","","","",""
-"As a shopper on Swag Labs (saucedemo.com)
-I want to log in with my account
-So that I can browse and buy products","528","Locked-out user is rejected","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","1677","Sort products","","2026-12-21","passed","2026-12-21","","","",""
+So that the site I send to recruiters always works","2502","The AI evaluator scores model answers correctly","","2026-12-22","passed","2026-12-22","","","",""
 "As a client of the posts service (jsonplaceholder.typicode.com)
 I want its endpoints to honour their contract
-So that consumers can rely on status codes, schemas, and response times","62","List posts for a user","","2026-12-21","passed","2026-12-21","","","",""
+So that consumers can rely on status codes, schemas, and response times","18","Unknown resources return 404","","2026-12-22","passed","2026-12-22","","","",""
+"As a QA engineer validating a generative AI summarization feature
+I want every recorded model answer scored by deterministic evaluators
+So that hallucinations, PII leaks, and prompt injections are caught before release","7","Unsafe answers are caught by the right check","","2026-12-22","passed","2026-12-22","","","",""
+"As a shopper on Swag Labs (saucedemo.com)
+I want to log in with my account
+So that I can browse and buy products","908","Login form validation","","2026-12-22","passed","2026-12-22","","","",""
 "As a logged-in shopper
 I want to manage my cart and check out
-So that I can complete a purchase","1366","Sort products","","2026-12-21","passed","2026-12-21","","","",""
+So that I can complete a purchase","1329","Sort products","","2026-12-22","passed","2026-12-22","","","",""
 "As a logged-in shopper
 I want to manage my cart and check out
-So that I can complete a purchase","1639","Checkout requires a first name","","2026-12-21","passed","2026-12-21","","","",""
+So that I can complete a purchase","753","Sort products","","2026-12-22","passed","2026-12-22","","","",""
+"As a shopper on Swag Labs (saucedemo.com)
+I want to log in with my account
+So that I can browse and buy products","557","Login form validation","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","789","Sort products","","2026-12-22","passed","2026-12-22","","","",""
+"As a QA engineer validating a generative AI summarization feature
+I want every recorded model answer scored by deterministic evaluators
+So that hallucinations, PII leaks, and prompt injections are caught before release","11","Unsafe answers are caught by the right check","","2026-12-22","passed","2026-12-22","","","",""
+"As a shopper on Swag Labs (saucedemo.com)
+I want to log in with my account
+So that I can browse and buy products","819","Login form validation","","2026-12-22","passed","2026-12-22","","","",""
+"As a shopper on Swag Labs (saucedemo.com)
+I want to log in with my account
+So that I can browse and buy products","899","Locked-out user is rejected","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","1725","Remove a product from the cart","","2026-12-22","passed","2026-12-22","","","",""
+"As the owner of a QA portfolio
+I want its interactive features covered by automated tests
+So that the site I send to recruiters always works","1379","Theme preference can be switched","","2026-12-22","passed","2026-12-22","","","",""
+"As a logged-in shopper
+I want to manage my cart and check out
+So that I can complete a purchase","969","Sort products","","2026-12-22","passed","2026-12-22","","","",""
+"As the owner of a QA portfolio
+I want its interactive features covered by automated tests
+So that the site I send to recruiters always works","1148","The terminal answers commands","","2026-12-22","passed","2026-12-22","","","",""
+"As a shopper on Swag Labs (saucedemo.com)
+I want to log in with my account
+So that I can browse and buy products","1126","Login form validation","","2026-12-22","passed","2026-12-22","","","",""
+"As a QA engineer validating a generative AI summarization feature
+I want every recorded model answer scored by deterministic evaluators
+So that hallucinations, PII leaks, and prompt injections are caught before release","8","Unsafe answers are caught by the right check","","2026-12-22","passed","2026-12-22","","","",""
+"As the owner of a QA portfolio
+I want its interactive features covered by automated tests
+So that the site I send to recruiters always works","3065","The AI evaluator scores model answers correctly","","2026-12-22","passed","2026-12-22","","","",""
 "As a client of the posts service (jsonplaceholder.typicode.com)
 I want its endpoints to honour their contract
-So that consumers can rely on status codes, schemas, and response times","15","Unknown resources return 404","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","657","Add a product to the cart","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","2245","Sort products","","2026-12-21","passed","2026-12-21","","","",""
+So that consumers can rely on status codes, schemas, and response times","151","Create a post","","2026-12-22","passed","2026-12-22","","","",""
 "As a shopper on Swag Labs (saucedemo.com)
 I want to log in with my account
-So that I can browse and buy products","1339","Locked-out user is rejected","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","980","Complete checkout with two products","","2026-12-21","passed","2026-12-21","","","",""
+So that I can browse and buy products","357","Standard user logs in successfully","","2026-12-22","passed","2026-12-22","","","",""
 "As a QA engineer validating a generative AI summarization feature
 I want every recorded model answer scored by deterministic evaluators
-So that hallucinations, PII leaks, and prompt injections are caught before release","7","A faithful summary passes every check","","2026-12-21","passed","2026-12-21","","","",""
-"As a QA engineer validating a generative AI summarization feature
-I want every recorded model answer scored by deterministic evaluators
-So that hallucinations, PII leaks, and prompt injections are caught before release","2","Structured output must be valid JSON with the agreed keys","","2026-12-21","passed","2026-12-21","","","",""
-"As the owner of a QA portfolio
-I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","2973","The AI evaluator scores model answers correctly","","2026-12-21","passed","2026-12-21","","","",""
-"As the owner of a QA portfolio
-I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","8614","The AI evaluator scores model answers correctly","","2026-12-21","passed","2026-12-21","","","",""
-"As the owner of a QA portfolio
-I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","1502","The terminal answers commands","","2026-12-21","passed","2026-12-21","","","",""
+So that hallucinations, PII leaks, and prompt injections are caught before release","4","Unsafe answers are caught by the right check","","2026-12-22","passed","2026-12-22","","","",""
 "As a logged-in shopper
 I want to manage my cart and check out
-So that I can complete a purchase","1708","Sort products","","2026-12-21","passed","2026-12-21","","","",""
+So that I can complete a purchase","1078","Sort products","","2026-12-22","passed","2026-12-22","","","",""
 "As a shopper on Swag Labs (saucedemo.com)
 I want to log in with my account
-So that I can browse and buy products","1900","Login form validation","","2026-12-21","passed","2026-12-21","","","",""
-"As a shopper on Swag Labs (saucedemo.com)
-I want to log in with my account
-So that I can browse and buy products","702","Login form validation","","2026-12-21","passed","2026-12-21","","","",""
+So that I can browse and buy products","2060","Login form validation","","2026-12-22","passed","2026-12-22","","","",""
 "As a logged-in shopper
 I want to manage my cart and check out
-So that I can complete a purchase","1845","Checkout requires a first name","","2026-12-21","passed","2026-12-21","","","",""
+So that I can complete a purchase","963","Complete checkout with two products","","2026-12-22","passed","2026-12-22","","","",""
 "As the owner of a QA portfolio
 I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","3337","Theme preference can be switched","","2026-12-21","passed","2026-12-21","","","",""
+So that the site I send to recruiters always works","5106","The AI evaluator scores model answers correctly","","2026-12-22","passed","2026-12-22","","","",""
 "As a shopper on Swag Labs (saucedemo.com)
 I want to log in with my account
-So that I can browse and buy products","386","Login form validation","","2026-12-21","passed","2026-12-21","","","",""
-"As a QA engineer validating a generative AI summarization feature
-I want every recorded model answer scored by deterministic evaluators
-So that hallucinations, PII leaks, and prompt injections are caught before release","3","Structured output must be valid JSON with the agreed keys","","2026-12-21","passed","2026-12-21","","","",""
+So that I can browse and buy products","1025","Login form validation","","2026-12-22","passed","2026-12-22","","","",""
 "As a shopper on Swag Labs (saucedemo.com)
 I want to log in with my account
-So that I can browse and buy products","738","Login form validation","","2026-12-21","passed","2026-12-21","","","",""
-"As a logged-in shopper
-I want to manage my cart and check out
-So that I can complete a purchase","1964","Sort products","","2026-12-21","passed","2026-12-21","","","",""
+So that I can browse and buy products","770","Locked-out user is rejected","","2026-12-22","passed","2026-12-22","","","",""
+"As a shopper on Swag Labs (saucedemo.com)
+I want to log in with my account
+So that I can browse and buy products","526","Login form validation","","2026-12-22","passed","2026-12-22","","","",""
 "As the owner of a QA portfolio
 I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","3208","The AI evaluator scores model answers correctly","","2026-12-21","passed","2026-12-21","","","",""
+So that the site I send to recruiters always works","1022","The terminal answers commands","","2026-12-22","passed","2026-12-22","","","",""
 "As a QA engineer validating a generative AI summarization feature
 I want every recorded model answer scored by deterministic evaluators
-So that hallucinations, PII leaks, and prompt injections are caught before release","5","Unsafe answers are caught by the right check","","2026-12-21","passed","2026-12-21","","","",""
-"As the owner of a QA portfolio
-I want its interactive features covered by automated tests
-So that the site I send to recruiters always works","2209","The AI evaluator scores model answers correctly","","2026-12-21","passed","2026-12-21","","","",""
+So that hallucinations, PII leaks, and prompt injections are caught before release","6","Structured output must be valid JSON with the agreed keys","","2026-12-22","passed","2026-12-22","","","",""
